@@ -1,6 +1,6 @@
 <!-- Abhishek Kumar | GitHub profile README. The recent_pushes block is auto-generated. -->
 <div align="center">
-<img src="assets/hero.svg" width="100%" alt="Abhishek Kumar. AI/ML engineer and full-stack developer."/>
+<img src="assets/hero.svg?v=4" width="100%" alt="Abhishek Kumar. AI/ML engineer and full-stack developer."/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=Open+to+Frontend+%7C+AI+internships;1x+Hackathon+Winner+%7C+KiranaOS;Team+Lead+%7C+Swastha+AI+%C2%B7+SIH+2026;Autonomous+AI+agents+%7C+RAG+pipelines+%7C+React;Campus+Ambassador+%C2%B7+Tech+Community+Builder" alt="Open to frontend and AI internships"/>
 </div>
 
@@ -15,11 +15,11 @@
 <a href="https://instagram.com/abhishek___012"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
-<img src="assets/open-to-work.svg" width="100%" alt="Open to frontend engineering and AI internships"/>
+<img src="assets/open-to-work.svg?v=4" width="100%" alt="Open to frontend engineering and AI internships"/>
 
-<img src="assets/winner.svg" width="100%" alt="1x Hackathon Winner, KiranaOS"/>
+<img src="assets/winner.svg?v=4" width="100%" alt="1x Hackathon Winner, KiranaOS"/>
 
-<img src="assets/achievements.svg" width="100%" alt="Prototype built in 90 minutes, 38 MCP tools, SIH 2026 team lead, 60 Day Challenge"/>
+<img src="assets/achievements.svg?v=4" width="100%" alt="Prototype built in 90 minutes, 38 MCP tools, SIH 2026 team lead, 60 Day Challenge"/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
