@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-label="Hackathon winner: Paytm Agentic Room Hackathon, 1st Place">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-label="1x Hackathon Winner, Project: KiranaOS">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#10261a"/></linearGradient>
 <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#d29922"/></linearGradient>
@@ -34,8 +34,8 @@
 <path d="M170 122 l3 6 6 3 -6 3 -3 6 -3 -6 -6 -3 6 -3z"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="1.3s" repeatCount="indefinite"/></path>
 </g>
 
-<text x="215" y="48" font-size="13" fill="#f2cc60" font-weight="700" letter-spacing="4" font-family="Segoe UI,Helvetica,Arial,sans-serif">HACKATHON WINNER<animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/></text>
-<text x="215" y="90" font-size="34" fill="#e6edf3" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">Paytm Agentic Room Hackathon</text>
-<text x="215" y="118" font-size="18" fill="#3fb950" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">1st Place</text>
-<text x="215" y="142" font-size="13" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif">PR Guardian AI · built in 90 minutes</text>
+<text x="215" y="48" font-size="13" fill="#f2cc60" font-weight="700" letter-spacing="4" font-family="Segoe UI,Helvetica,Arial,sans-serif">ACHIEVEMENT UNLOCKED<animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/></text>
+<text x="215" y="90" font-size="34" fill="#e6edf3" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">1x Hackathon Winner</text>
+<text x="215" y="118" font-size="18" fill="#3fb950" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Project: KiranaOS</text>
+<text x="215" y="142" font-size="13" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif">AI assistant for neighbourhood kirana stores</text>
 </svg>

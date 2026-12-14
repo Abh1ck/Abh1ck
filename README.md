@@ -1,7 +1,7 @@
 <!-- Abhishek Kumar | GitHub profile README. The recent_pushes block is auto-generated. -->
 <div align="center">
 <img src="assets/hero.svg" width="100%" alt="Abhishek Kumar. AI agents, voice AI and full-stack development."/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=Open+to+AI+%7C+Backend+%7C+Full-Stack+internships;Team+Lead+%7C+Swastha+AI+%C2%B7+SIH+2026;Building+AI+agents+with+MCP+and+FastMCP;Exploring+multilingual+AI+voice+agents;Turning+ideas+into+working+software" alt="Open to internships, SIH 2026 team lead, AI agents and voice AI"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=Open+to+Frontend+%7C+AI+internships;Team+Lead+%7C+Swastha+AI+%C2%B7+SIH+2026;Building+AI+agents+with+MCP+and+FastMCP;Exploring+multilingual+AI+voice+agents;Turning+ideas+into+working+software" alt="Open to frontend and AI internships"/>
 </div>
 
 <p align="center">
@@ -13,10 +13,9 @@
 <a href="https://instagram.com/abhishek___012"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
-<img src="assets/open-to-work.svg" width="100%" alt="Open to AI agents, backend and full-stack internships"/>
+<img src="assets/open-to-work.svg" width="100%" alt="Open to frontend engineering and AI internships"/>
 
-<!-- EDIT: regenerate with: python scripts/make_winner.py "Hackathon Name" "1st Place" "Project · one line" -->
-<img src="assets/winner.svg" width="100%" alt="Hackathon winner"/>
+<img src="assets/winner.svg" width="100%" alt="1x Hackathon Winner, KiranaOS"/>
 
 <img src="assets/achievements.svg" width="100%" alt="Prototype built in 90 minutes, 38 MCP tools, SIH 2026 team lead, 60 Day Challenge"/>
 
@@ -31,7 +30,7 @@
 </tr></table>
 
 <p align="center">
-<b>Looking for:</b> AI Agent / Applied AI Intern · Backend Intern · Full-Stack Intern<br>
+<b>Looking for:</b> Frontend Engineer Intern · AI Intern<br>
 <b>Based in:</b> Bengaluru, India<br>
 <a href="mailto:abhishekkumaramba89@gmail.com"><b>📫 abhishekkumaramba89@gmail.com</b></a>
 </p>
@@ -43,7 +42,7 @@
 I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–2029)**, focused on **AI agents and voice AI**.
 
 - 🔭 **Building:** KiranaOS, an assistant for neighbourhood kirana stores
-- 🎯 **Focus:** AI agents, voice interfaces and backend engineering
+- 🎯 **Focus:** frontend engineering, AI agents and voice interfaces
 - 🌱 **Exploring:** RAG, agent orchestration, multilingual voice agents, Spring Boot, scalable backends
 - 👥 **Community:** Operations Co-Lead at GRI · Campus Ambassador at CampusCrew
 - 📈 **Academics:** SGPA 7.5 (Sem 1) · 8.0 (Sem 2)
@@ -153,7 +152,7 @@ I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–
 
 ## 🤝 Events
 
-- 🏆 **Winner**, YOUR HACKATHON NAME (2026): 1st Place, built PROJECT NAME  <!-- EDIT this line -->
+- 🏆 **1x Hackathon Winner** · KiranaOS
 - **The Agentic Room**, Agentic AI Hackathon, Paytm (2026): participant, built PR Guardian AI
 - **Build with Agora, BLR** by KNOTiC: Certificate of Participation
 - **Paytm AI Workshop** (Dec 2026): Certificate of Participation
@@ -161,6 +160,7 @@ I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–
 
 ## 📜 Certifications &amp; learning
 
+- Build with Agora, BLR (KNOTiC): Certificate of Participation · Paytm AI Workshop: Certificate of Participation
 - AWS Solutions Architecture Job Simulation (Forage) · Google Cloud Arcade
 - Microsoft Copilot AI Suite · Machine Learning Fundamentals · Cybersecurity Fundamentals
 - LinkedIn Learning: Graph Neural Networks · AI Foundations: Machine Learning · Computer Architecture Essentials

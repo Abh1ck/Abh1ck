@@ -29,7 +29,7 @@ for i in range(34):
         f'<animateTransform attributeName="transform" additive="sum" type="rotate" values="0 {x} -6;{rot} {x} -6" dur="{dur}s" begin="{d}s" repeatCount="indefinite"/></g>'
     )
 
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Hackathon winner: {name}, {place}">
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{name}, {place}">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#10261a"/></linearGradient>
 <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#d29922"/></linearGradient>
@@ -65,7 +65,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 <path d="M170 122 l3 6 6 3 -6 3 -3 6 -3 -6 -6 -3 6 -3z"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="1.3s" repeatCount="indefinite"/></path>
 </g>
 
-<text x="215" y="48" font-size="13" fill="#f2cc60" font-weight="700" letter-spacing="4" font-family="{F}">HACKATHON WINNER<animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/></text>
+<text x="215" y="48" font-size="13" fill="#f2cc60" font-weight="700" letter-spacing="4" font-family="{F}">ACHIEVEMENT UNLOCKED<animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/></text>
 <text x="215" y="90" font-size="34" fill="#e6edf3" font-weight="700" font-family="{F}">{name}</text>
 <text x="215" y="118" font-size="18" fill="#3fb950" font-weight="600" font-family="{F}">{place}</text>
 <text x="215" y="142" font-size="13" fill="#8b949e" font-family="{F}">{sub}</text>
