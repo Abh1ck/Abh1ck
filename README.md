@@ -1,8 +1,10 @@
 <!-- Abhishek Kumar | GitHub profile README. The recent_pushes block is auto-generated. -->
 <div align="center">
-<img src="assets/hero.svg" width="100%" alt="Abhishek Kumar. AI agents, voice AI and full-stack development."/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=Open+to+Frontend+%7C+AI+internships;Team+Lead+%7C+Swastha+AI+%C2%B7+SIH+2026;Building+AI+agents+with+MCP+and+FastMCP;Exploring+multilingual+AI+voice+agents;Turning+ideas+into+working+software" alt="Open to frontend and AI internships"/>
+<img src="assets/hero.svg" width="100%" alt="Abhishek Kumar. AI/ML engineer and full-stack developer."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=Open+to+Frontend+%7C+AI+internships;1x+Hackathon+Winner+%7C+KiranaOS;Team+Lead+%7C+Swastha+AI+%C2%B7+SIH+2026;Autonomous+AI+agents+%7C+RAG+pipelines+%7C+React;Campus+Ambassador+%C2%B7+Tech+Community+Builder" alt="Open to frontend and AI internships"/>
 </div>
+
+<p align="center"><b>B.Tech CSE @ JAIN University · 1× Hackathon Winner 🏆 · AI &amp; Full-Stack Developer</b><br>Core Member @ GRI · Campus Ambassador @ CampusCrew · Tech Community Builder</p>
 
 <p align="center">
 <a href="mailto:abhishekkumaramba89@gmail.com"><img src="https://img.shields.io/badge/Hire%20me-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me"/></a>
@@ -26,7 +28,7 @@
 <table width="100%"><tr>
 <td width="33%" valign="top" align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="56" alt=""/><h3>I build agent tooling</h3><p align="left">Four MCP servers with <b>38 tools</b> for inventory, billing, customers and suppliers in <a href="https://github.com/Abh1ck/KiranaOS">KiranaOS</a>.</p></td>
 <td width="33%" valign="top" align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="56" alt=""/><h3>I build end to end</h3><p align="left">React and TypeScript interfaces, FastAPI services, SQLAlchemy models, Alembic migrations and tests with Pytest and Vitest.</p></td>
-<td width="33%" valign="top" align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="56" alt=""/><h3>I show up and ship</h3><p align="left">I built <b>PR Guardian AI in 90 minutes</b> at Paytm's Agentic Room hackathon and lead a Smart India Hackathon 2026 team.</p></td>
+<td width="33%" valign="top" align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="56" alt=""/><h3>I show up and ship</h3><p align="left">I'm a <b>1× hackathon winner</b>, built <b>PR Guardian AI in 90 minutes</b> at Paytm's Agentic Room hackathon and lead a Smart India Hackathon 2026 team.</p></td>
 </tr></table>
 
 <p align="center">
@@ -39,12 +41,12 @@
 <td width="60%" valign="top">
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" alt=""/> About me</h2>
 
-I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–2029)**, focused on **AI agents and voice AI**.
+I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–2029)**, focused on **AI agents, RAG pipelines and full-stack development**.
 
 - 🔭 **Building:** KiranaOS, an assistant for neighbourhood kirana stores
 - 🎯 **Focus:** frontend engineering, AI agents and voice interfaces
 - 🌱 **Exploring:** RAG, agent orchestration, multilingual voice agents, Spring Boot, scalable backends
-- 👥 **Community:** Operations Co-Lead at GRI · Campus Ambassador at CampusCrew
+- 👥 **Community:** Core Member (Operations Co-Lead) at GRI · Campus Ambassador at CampusCrew · Tech Community Builder
 - 📈 **Academics:** SGPA 7.5 (Sem 1) · 8.0 (Sem 2)
 - 🧩 **Daily practice:** one DSA problem and one LeetCode problem a day
 
@@ -152,7 +154,8 @@ I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–
 
 ## 🤝 Events
 
-- 🏆 **1x Hackathon Winner** · KiranaOS
+- 🏆 **1× Hackathon Winner** · KiranaOS
+- 🎓 **Campus Ambassador**, CampusCrew
 - **The Agentic Room**, Agentic AI Hackathon, Paytm (2026): participant, built PR Guardian AI
 - **Build with Agora, BLR** by KNOTiC: Certificate of Participation
 - **Paytm AI Workshop** (Dec 2026): Certificate of Participation
