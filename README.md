@@ -142,8 +142,8 @@ I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–
 <!-- recent_pushes starts -->
 
 - [KiranaOS](https://github.com/Abh1ck/KiranaOS) · 2026-12-10
+- [abhishek-portfolio](https://github.com/Abh1ck/abhishek-portfolio) · 2026-12-06
 - [Agent-room](https://github.com/Abh1ck/Agent-room) · 2026-11-22
-- [cachex](https://github.com/Abh1ck/CacheX) · 2026-11-15
 
 <!-- recent_pushes ends -->
 
