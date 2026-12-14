@@ -1,130 +1,180 @@
-<!-- Abhishek Kumar | GitHub profile README -->
+<!-- Abhishek Kumar | GitHub profile README. The recent_pushes block is auto-generated. -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:3fb950&height=230&section=header&text=Abhishek%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Developer&descAlignY=59&descSize=19" alt="Abhishek Kumar — AI and Full-Stack Developer" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=760&lines=1x+Hackathon+Winner+%7C+Knotic;Building+AI+agents+with+MCP;Turning+ideas+into+working+software;Campus+Ambassador+%7C+Community+Builder;Always+learning.+Always+building." alt="1x Hackathon Winner, AI agents, community builder" />
-  <p>
-    <a href="https://abhishekku.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-    <a href="https://www.linkedin.com/in/abhishek-kumar-b67742380"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:abhishekkumaramba89@gmail.com"><img src="https://img.shields.io/badge/Contact%20Me-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-    <a href="https://www.leetcode.com/abhishek___012"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-    <a href="https://auth.geeksforgeeks.org/user/abhishek012"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
-  </p>
-  <img src="https://img.shields.io/badge/OPEN%20TO-AI%20%7C%20Backend%20%7C%20Full--Stack%20Internships-238636?style=flat-square" alt="Open to internships"/>
-  <img src="https://komarev.com/ghpvc/?username=abh1ck&label=Profile%20views&color=238636&style=flat-square" alt="Profile views"/>
+<img src="assets/hero.svg" width="100%" alt="Abhishek Kumar. AI agents, voice AI and full-stack development."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=Open+to+AI+%7C+Backend+%7C+Full-Stack+internships;Team+Lead+%7C+Swastha+AI+%C2%B7+SIH+2026;Building+AI+agents+with+MCP+and+FastMCP;Exploring+multilingual+AI+voice+agents;Turning+ideas+into+working+software" alt="Open to internships, SIH 2026 team lead, AI agents and voice AI"/>
 </div>
 
-<h2 align="center">🏆 Milestones & Achievements</h2>
-<table width="100%">
-<tr>
-<td width="25%" align="center"><h1>1×</h1><b>Hackathon Winner</b><br/>Knotic</td>
-<td width="25%" align="center"><h1>60</h1><b>Day Coding Challenge</b><br/>GeeksforGeeks · Completed</td>
-<td width="25%" align="center"><h1>148</h1><b>Student Teams</b><br/>GRI coordination initiative</td>
-<td width="25%" align="center"><h1>CA</h1><b>Campus Ambassador</b><br/>CampusCrew</td>
-</tr>
-</table>
+<p align="center">
+<a href="mailto:abhishekkumaramba89@gmail.com"><img src="https://img.shields.io/badge/Hire%20me-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me"/></a>
+<a href="https://www.linkedin.com/in/abhishek-kumar-b67742380"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://abhishekku.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://leetcode.com/u/Abhishek___012/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://www.geeksforgeeks.org/profile/abhishek012"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
+<a href="https://instagram.com/abhishek___012"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+</p>
 
-<h2 align="center">⚡ What I bring to the table</h2>
+<img src="assets/open-to-work.svg" width="100%" alt="Open to AI agents, backend and full-stack internships"/>
+
+<!-- EDIT: regenerate with: python scripts/make_winner.py "Hackathon Name" "1st Place" "Project · one line" -->
+<img src="assets/winner.svg" width="100%" alt="Hackathon winner"/>
+
+<img src="assets/achievements.svg" width="100%" alt="Prototype built in 90 minutes, 38 MCP tools, SIH 2026 team lead, 60 Day Challenge"/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="34" alt=""/> Why work with me</h2>
+
 <table width="100%"><tr>
-<td width="33%" valign="top" align="center"><img width="55" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt=""/><h3>AI that does things</h3><p align="left">I build AI-powered applications, experiment with agent workflows and connect models to real application tools using MCP.</p></td>
-<td width="33%" valign="top" align="center"><img width="55" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt=""/><h3>End-to-end engineering</h3><p align="left">From React interfaces to FastAPI services, database migrations and automated tests, I enjoy building complete working systems.</p></td>
-<td width="33%" valign="top" align="center"><img width="55" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt=""/><h3>Build with communities</h3><p align="left">Hackathons, campus initiatives and developer meetups help me collaborate, learn quickly and turn ideas into prototypes.</p></td>
+<td width="33%" valign="top" align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="56" alt=""/><h3>I build agent tooling</h3><p align="left">Four MCP servers with <b>38 tools</b> for inventory, billing, customers and suppliers in <a href="https://github.com/Abh1ck/KiranaOS">KiranaOS</a>.</p></td>
+<td width="33%" valign="top" align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="56" alt=""/><h3>I build end to end</h3><p align="left">React and TypeScript interfaces, FastAPI services, SQLAlchemy models, Alembic migrations and tests with Pytest and Vitest.</p></td>
+<td width="33%" valign="top" align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="56" alt=""/><h3>I show up and ship</h3><p align="left">I built <b>PR Guardian AI in 90 minutes</b> at Paytm's Agentic Room hackathon and lead a Smart India Hackathon 2026 team.</p></td>
 </tr></table>
 
-## 👋 About me
+<p align="center">
+<b>Looking for:</b> AI Agent / Applied AI Intern · Backend Intern · Full-Stack Intern<br>
+<b>Based in:</b> Bengaluru, India<br>
+<a href="mailto:abhishekkumaramba89@gmail.com"><b>📫 abhishekkumaramba89@gmail.com</b></a>
+</p>
 
-I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–2029)**, building at the intersection of AI and software engineering.
+<table width="100%"><tr>
+<td width="60%" valign="top">
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" alt=""/> About me</h2>
 
-- 🏆 1× Hackathon Winner — Knotic
-- 🔭 Building AI agents, full-stack applications and practical developer tools
-- 🌱 Currently learning **Spring Boot, Retrieval-Augmented Generation (RAG)** and backend architecture
-- 👥 Core Member, GRI Operations Team; previously Operations Co-Lead
-- 🎓 Campus Ambassador at CampusCrew
-- 📍 Bengaluru, India | Open to internships and collaboration
+I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–2029)**, focused on **AI agents and voice AI**.
 
-## 🚀 Selected projects — proof of work
+- 🔭 **Building:** KiranaOS, an assistant for neighbourhood kirana stores
+- 🎯 **Focus:** AI agents, voice interfaces and backend engineering
+- 🌱 **Exploring:** RAG, agent orchestration, multilingual voice agents, Spring Boot, scalable backends
+- 👥 **Community:** Operations Co-Lead at GRI · Campus Ambassador at CampusCrew
+- 📈 **Academics:** SGPA 7.5 (Sem 1) · 8.0 (Sem 2)
+- 🧩 **Daily practice:** one DSA problem and one LeetCode problem a day
 
-| Project | What I built | Stack |
-|:--|:--|:--|
-| **[KiranaOS](https://github.com/Abh1ck/KiranaOS)** | AI-powered kirana store management prototype with MCP tools for inventory, billing, customers, suppliers and analytics | FastAPI, React, TypeScript, SQLAlchemy, MCP |
-| **ArthOS** · In development | Full-stack application with a FastAPI backend, database migrations and automated tests | Python, FastAPI, Alembic |
-| **[CacheX](https://abhishek-cachex.streamlit.app/)** | Interactive cache simulator comparing FIFO, LRU, LFU and adaptive policies | Python, Streamlit |
-| **[PR Guardian AI](https://github.com/Abh1ck/Agent-room)** | AI-assisted pull request review prototype | Python, Gemini, Streamlit |
-| **Swastha AI / MediKiosk** | Healthcare interface projects for patient workflows, consent and document handling | React, Vite, REST APIs |
-| **Skin Cancer Classification** | HAM10000 image classification experiment using transfer learning and Grad-CAM | TensorFlow, MobileNetV2, Python |
-| **Retail Sales DSS** | Sales analytics dashboard for trends and customer insights | FastAPI, React |
-| **[Personal Portfolio](https://abhishekku.vercel.app/)** | Developer portfolio showcasing projects, skills and experience | React, Vite, Vercel |
+</td>
+<td width="40%" align="center"><img src="assets/voice-orb.svg" width="100%" alt="Animated voice orb"/></td>
+</tr></table>
 
-> KiranaOS communication features are prototype workflows; live call and email delivery require provider integrations.
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2 align="center">🛠️ Engineering toolbelt</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="34" alt=""/> How my agent project fits together</h2>
+<img src="assets/architecture.svg" width="100%" alt="KiranaOS architecture, with built and planned parts marked"/>
+
+<h2 align="center">🚀 Projects: proof of work</h2>
+
+| | Project | What I built | Stack |
+|:-:|:--|:--|:--|
+| 🏪 | **[KiranaOS](https://github.com/Abh1ck/KiranaOS)** · in development | Retail management with MCP tools and tenant-isolation tests | FastAPI, React, TypeScript, SQLAlchemy, FastMCP |
+| 🩺 | **Swastha AI** · SIH 2026 (SIH26047) | Team Lead: patient dashboard, AI consultation and document upload/scan interfaces | React |
+| 🛡️ | **[PR Guardian AI](https://github.com/Abh1ck/Agent-room)** | Built in 90 minutes: syntax validation and security-pattern scanning with AI fallback | Python, Gemini, Streamlit |
+| ⚡ | **[CacheX](https://github.com/Abh1ck/CacheX)** · [live](https://abhishek-cachex.streamlit.app/) | Cache simulator comparing FIFO, LRU, LFU and an adaptive policy | Python, Streamlit, Plotly |
+| 🧱 | **ArthOS** · in development | Full-stack app with migrations and automated tests | Python, FastAPI, Alembic |
+| 🏥 | **MediKiosk** | Healthcare kiosk: patient identification, medical history, document upload | React, Vite |
+| 🔬 | **Skin Cancer Classification** | HAM10000 experiment: 71.22% baseline accuracy, 70.21% weighted F1 (not a diagnostic tool) | TensorFlow, MobileNetV2 |
+| 📊 | **Retail Sales DSS** | Dashboard for sales trends and customer insights | FastAPI, React |
+
 <div align="center">
-<h3>Languages</h3>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&perline=8" alt="Python, Java, C++, JavaScript, TypeScript"/>
-<h3>AI, ML & Agentic Systems</h3>
-<img src="https://img.shields.io/badge/Model%20Context%20Protocol-181717?style=for-the-badge" alt="MCP"/>
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="34" alt=""/> Toolbelt</h2>
+
+<p><b>🤖 Agentic &amp; Generative AI</b></p>
+<img src="https://img.shields.io/badge/MCP-181717?style=for-the-badge" alt="MCP"/>
+<img src="https://img.shields.io/badge/FastMCP-238636?style=for-the-badge" alt="FastMCP"/>
+<img src="https://img.shields.io/badge/AI%20Agents-8957E5?style=for-the-badge" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Tool%20Calling-6E40C9?style=for-the-badge" alt="Tool Calling"/>
+<img src="https://img.shields.io/badge/LLM%20Integration-1F6FEB?style=for-the-badge" alt="LLM Integration"/>
+<img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-D97757?style=for-the-badge" alt="Prompt Engineering"/>
+<p><b>🧠 AI / ML</b></p>
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/MobileNetV2-444444?style=for-the-badge" alt="MobileNetV2"/>
+<img src="https://img.shields.io/badge/Transfer%20Learning-555555?style=for-the-badge" alt="Transfer Learning"/>
+<img src="https://img.shields.io/badge/Grad--CAM-B31B1B?style=for-the-badge" alt="Grad-CAM"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<h3>Frontend & Backend</h3>
-<img src="https://skillicons.dev/icons?i=react,vite,html,css,bootstrap,fastapi,sqlite&perline=8" alt="React, Vite, HTML, CSS, Bootstrap, FastAPI, SQLite"/>
-<p><img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge" alt="SQLAlchemy"/> <img src="https://img.shields.io/badge/Alembic-555555?style=for-the-badge" alt="Alembic"/> <img src="https://img.shields.io/badge/REST%20APIs-238636?style=for-the-badge" alt="REST APIs"/> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/></p>
-<h3>Developer tools & cloud exposure</h3>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws,gcp&perline=8" alt="Git, GitHub, VS Code, Vercel, AWS, Google Cloud"/>
-<h3>Currently learning</h3>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/> <img src="https://img.shields.io/badge/RAG-8957E5?style=for-the-badge" alt="RAG"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge" alt="Plotly"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge" alt="Jupyter"/>
+<p><b>⚙️ Backend &amp; Database</b></p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/REST%20APIs-238636?style=for-the-badge" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
+<img src="https://img.shields.io/badge/SQLAlchemy%202.0-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy 2.0"/>
+<img src="https://img.shields.io/badge/Alembic-555555?style=for-the-badge" alt="Alembic"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+<img src="https://img.shields.io/badge/Relational%20DB%20Design-30363D?style=for-the-badge" alt="Relational DB Design"/>
+<p><b>🎨 Frontend</b></p>
+<img src="https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React 19"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-B8860B?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+<img src="https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router"/>
+<img src="https://img.shields.io/badge/Responsive%20Design-30363D?style=for-the-badge" alt="Responsive Design"/>
+<p><b>🏗️ Architecture &amp; Testing</b></p>
+<img src="https://img.shields.io/badge/Service%20Layer-30363D?style=for-the-badge" alt="Service Layer"/>
+<img src="https://img.shields.io/badge/Multi--Tenant%20Systems-30363D?style=for-the-badge" alt="Multi-Tenant Systems"/>
+<img src="https://img.shields.io/badge/Modular%20Backend-30363D?style=for-the-badge" alt="Modular Backend"/>
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
+<img src="https://img.shields.io/badge/API%20Testing-238636?style=for-the-badge" alt="API Testing"/>
+<img src="https://img.shields.io/badge/Integration%20Testing-238636?style=for-the-badge" alt="Integration Testing"/>
+<p><b>🛠️ AI Dev Tools &amp; Workflow</b></p>
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
+<img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity"/>
+<img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Postman--style%20API%20Workflows-FF6C37?style=for-the-badge" alt="Postman-style API Workflows"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" alt="VS Code"/>
+<p><b>📚 Also write</b></p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL"/>
 </div>
 
-## 🌍 Leadership & community
+<table width="100%"><tr>
+<td width="50%" valign="top">
+<h3>🕒 Recently pushed</h3>
 
-| Role | Organization | Contribution |
-|:--|:--|:--|
-| Campus Ambassador | CampusCrew | Campus engagement and community building |
-| Core Member / former Operations Co-Lead | Centre for Grassroots Research and Innovations (GRI) | Student team coordination, research initiatives and field activities |
-| Hackathon participant & winner | Knotic and developer communities | Rapid prototyping and AI application development |
+<!-- recent_pushes starts -->
 
-## 📜 Certifications & learning
+- [KiranaOS](https://github.com/Abh1ck/KiranaOS) · 2026-12-10
+- [Agent-room](https://github.com/Abh1ck/Agent-room) · 2026-11-22
+- [cachex](https://github.com/Abh1ck/CacheX) · 2026-11-15
 
-- AWS Solutions Architecture Job Simulation — Forage
-- Google Cloud Arcade — foundational learning
-- Microsoft Copilot AI Suite
-- Machine Learning Fundamentals · Cybersecurity Fundamentals
-- LinkedIn Learning — Graph Neural Networks, AI Foundations and Computer Architecture Essentials
-- Nestlé E-learning 2026 — Resilience
+<!-- recent_pushes ends -->
 
-## 💻 Developer snapshot
+</td>
+<td width="50%" valign="top"><h3>🖥️ abhishek@dev</h3><img src="assets/neofetch.svg" width="100%" alt="Profile summary card"/></td>
+</tr></table>
 
-```yaml
-name: Abhishek Kumar
-location: Bengaluru, India
-focus: [Agentic AI, Full-Stack Development, Backend Engineering]
-currently_learning: [Spring Boot, RAG]
-achievement: 1x Hackathon Winner
-open_to: [Internships, Collaboration, Hackathons]
-```
+## 🤝 Events
 
-<h2 align="center">📊 GitHub activity</h2>
-<div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=abh1ck&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true"/>
-<img src="https://github-readme-stats.vercel.app/api?username=abh1ck&amp;show_icons=true&amp;hide_border=true" alt="GitHub stats" width="48%"/>
-</picture>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=abh1ck&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abh1ck&amp;layout=compact&amp;hide_border=true" alt="Top languages" width="48%"/>
-</picture>
-<br/>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=abh1ck&amp;theme=github-dark-blue&amp;hide_border=true"/>
-<img src="https://streak-stats.demolab.com/?user=abh1ck&amp;hide_border=true" alt="GitHub streak"/>
-</picture>
-<br/>
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=abh1ck&amp;theme=github-compact&amp;hide_border=true" alt="Contribution activity graph"/>
-</div>
+- 🏆 **Winner**, YOUR HACKATHON NAME (2026): 1st Place, built PROJECT NAME  <!-- EDIT this line -->
+- **The Agentic Room**, Agentic AI Hackathon, Paytm (2026): participant, built PR Guardian AI
+- **Build with Agora, BLR** by KNOTiC: Certificate of Participation
+- **Paytm AI Workshop** (Dec 2026): Certificate of Participation
+- **Paytm AI Community Meetup**, Bengaluru (Dec 2026): attendee
+
+## 📜 Certifications &amp; learning
+
+- AWS Solutions Architecture Job Simulation (Forage) · Google Cloud Arcade
+- Microsoft Copilot AI Suite · Machine Learning Fundamentals · Cybersecurity Fundamentals
+- LinkedIn Learning: Graph Neural Networks · AI Foundations: Machine Learning · Computer Architecture Essentials
+- Nestlé E-learning 2026: Resilience (Nesternship Programme)
 
 <div align="center">
-<h3>Build with purpose. Learn in public. Keep shipping.</h3>
-<p>Have an interesting idea or internship opportunity? <a href="mailto:abhishekkumaramba89@gmail.com"><b>Let's connect.</b></a></p>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:064e3b,100:3fb950&amp;height=110&amp;section=footer" alt=""/>
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="34" alt=""/> GitHub activity</h2>
+<img src="https://streak-stats.demolab.com/?user=abh1ck&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=abh1ck&theme=github-compact&hide_border=true" alt="Contribution activity graph"/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abh1ck/Abh1ck/output/github-snake-dark.svg">
+<img src="https://raw.githubusercontent.com/Abh1ck/Abh1ck/output/github-snake.svg" width="100%" alt="Contribution snake">
+</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,45:0e4429,100:0d1117&height=110&section=footer" width="100%" alt=""/>
+<p><b>Building with AI agents or voice? <a href="mailto:abhishekkumaramba89@gmail.com">Let's talk.</a></b></p>
+<img src="https://komarev.com/ghpvc/?username=abh1ck&label=Profile%20views&color=238636&style=flat-square" alt="Profile views"/>
 </div>
