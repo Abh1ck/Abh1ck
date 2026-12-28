@@ -142,8 +142,8 @@ I'm a B.Tech CSE student at **JAIN (Deemed-to-be University), Bengaluru (2025–
 
 <!-- recent_pushes starts -->
 
+- [ArthOS](https://github.com/Abh1ck/ArthOS) — ArthOS — An autonomous financial employee powered by Munshi AI, six specialized … · 2026-12-28
 - [SlotPilot](https://github.com/Abh1ck/SlotPilot) — SlotPilot is an AI-powered smart parking and urban mobility platform built with … · 2026-12-25
-- [ArthOS](https://github.com/Abh1ck/ArthOS) — ArthOS — An autonomous financial employee powered by Munshi AI, six specialized … · 2026-12-16
 - [KiranaOS](https://github.com/Abh1ck/KiranaOS) · 2026-12-10
 
 <!-- recent_pushes ends -->
